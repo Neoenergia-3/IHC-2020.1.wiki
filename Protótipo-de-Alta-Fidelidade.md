@@ -27,6 +27,7 @@
 
 <p align=”justify”> &emsp;&emsp;Diante disso, os ajustes para o nova versão do protótipo foram feitos com o objetivo de que o protótipo ficasse o mais funcional e intuitivo possível. Dentre os feedbacks recebidos, foi possível destacar três quesitos que trouxeram à usabilidade confusão no momento da interação. Os principais pontos de ajustes identificados foram: 
 </p>
+
 * **Melhorar a interpretação das metáforas do sistema;**
 * **Melhorar a possibilidade de personalização do sistema;**
 * **Melhorar a prevenção de erros cometidos pelo usuário;** 
