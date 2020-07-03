@@ -8,7 +8,7 @@
  
 
 ## Persona 01
- #### **Imagem aqui**
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Personas/Persona_1.png)
 
 ### Perfil
 
@@ -26,7 +26,7 @@
 
 
 ## Persona 02
- #### **Imagem aqui**
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Personas/Persona_2.png)
 
 ### Perfil
 
