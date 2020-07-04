@@ -20,5 +20,5 @@ O TOI (Termo de Ocorrência de Irregularidade) é o documento legal que tem como
 
 Além do documento, os técnicos também precisam adicionar fotos do medidor ao sistema e, em alguns casos, retirá-lo para que possa ser mandado ao laboratório, onde é feita uma análise para descobrir se realmente algo afetou a medição de consumo daquele equipamento. O resultado dessa perícia sai através de um laudo final, que é avaliado juntamente às fotos e ao TOI referentes àquela UC. 
 
-	Caso fique comprovada a irregularidade, apenas com a disposição de todos estes recursos (documentos) é que a Companhia Elétrica pode, juridicamente, cobrar o valor de recuperação do consumidor. O cálculo desse valor é feito através da média dos últimos 12 meses de consumo daquela UC, sendo enviado diretamente para o titular como fatura. 
-# 
+Caso fique comprovada a irregularidade, apenas com a disposição de todos estes recursos (documentos) é que a Companhia Elétrica pode, juridicamente, cobrar o valor de recuperação do consumidor. O cálculo desse valor é feito através da média dos últimos 12 meses de consumo daquela UC, sendo enviado diretamente para o titular como fatura. 
+
