@@ -14,7 +14,7 @@
 
 #### [Versao 1](https://xd.adobe.com/view/503c36f0-6907-4742-5f02-460fbcd175ce-260d/screen/dddaa629-8415-4f10-b6f6-a4875754369c/P-gina-Inicial-Ordem-de-servi-o-edit)
 
-#### ** Imagens telas versao 2**
+#### ** Imagens telas versao 1**
 
 ## Versao 2
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/01.jpg)
@@ -56,4 +56,23 @@
 
 #### [Versao 2]()
 
-#### ** Imagens telas versao 2**
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/01.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/02.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/03.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/04.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/05.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/06.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/07.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/08.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/09.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/10.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/11.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/12.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/13.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/14.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/15.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/16.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/17.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/18.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/19.jpg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/20.jpg)
