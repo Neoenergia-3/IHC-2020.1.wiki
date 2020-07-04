@@ -10,6 +10,8 @@
 <p align=”justify”> &emsp;&emsp;Ao final das considerações, a primeira versão digital do protótipo pode ser visualizada através do link abaixo:
 </p>
 
+## Link acesso [Versao 1](https://xd.adobe.com/view/503c36f0-6907-4742-5f02-460fbcd175ce-260d/screen/dddaa629-8415-4f10-b6f6-a4875754369c/P-gina-Inicial-Ordem-de-servi-o-edit)
+
 ### Telas Versao 1
 
 #### Tela de Inicio 
@@ -26,10 +28,6 @@
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_1/06.svg)
 #### Tela Ordem de Servicos 1
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_1/07.svg)
-
-#### [Versao 1](https://xd.adobe.com/view/503c36f0-6907-4742-5f02-460fbcd175ce-260d/screen/dddaa629-8415-4f10-b6f6-a4875754369c/P-gina-Inicial-Ordem-de-servi-o-edit)
-
-#### ** Imagens telas versao 1**
 
 ## Versao 2
 
@@ -49,7 +47,8 @@
 <p align=”justify”> &emsp;&emsp;A partir dessas concepções, o protótipo inicial passou por algumas mudanças que visavam melhorar os pontos criticados, mas manter os aspectos que foram bem avaliados nos testes, culminando em um aperfeiçoamento do sistema. Após alterações de layout, inclusão de feedbacks, mudanças em interações e maior clareza no posicionamento de informações, a segunda versão do protótipo pode ser visualizada abaixo:
 </p>
 
-### [Versao 2]()
+## Link acesso [Versao 2](https://xd.adobe.com/view/3345955c-7990-4339-4c8f-83ffe94cc8e6-4574/screen/fdef3b71-b65b-4910-9a56-71f12d108550/)
+
 #### Tela de inicio
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/01.jpg)
 #### Tela de login 1
@@ -72,15 +71,15 @@
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/12.jpg)
 #### Tela Editar ou Adicionar Ordens de Servicos
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/13.jpg)
-#### Tela Ordenm de Servico 1
+#### Tela Ordem de Servico 1
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/15.jpg)
-#### Tela Ordenm de Servico 2
+#### Tela Ordem de Servico 2
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/16.jpg)
-#### Tela Ordenm de Servico 3
+#### Tela Ordem de Servico 3
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/17.jpg)
-#### Tela Ordenm de Servico 4
+#### Tela Ordem de Servico 4
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/18.jpg)
-#### Tela Ordenm de Servico 5
+#### Tela Ordem de Servico 5
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/19.jpg)
-#### Tela Ordenm de Servico 6
+#### Tela Ordem de Servico 6
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_2/20.jpg)
