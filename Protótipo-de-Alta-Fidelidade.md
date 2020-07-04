@@ -11,6 +11,13 @@
 </p>
 
 ### Telas Versao 1
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_1/01.svg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_1/02.svg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_1/03.svg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_1/04.svg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_1/05.svg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_1/06.svg)
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Prototipo/Versao_1/07.svg)
 
 #### [Versao 1](https://xd.adobe.com/view/503c36f0-6907-4742-5f02-460fbcd175ce-260d/screen/dddaa629-8415-4f10-b6f6-a4875754369c/P-gina-Inicial-Ordem-de-servi-o-edit)
 
