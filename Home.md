@@ -44,7 +44,9 @@
 <p align=”justify”> &emsp;&emsp;Entendidas estas oportunidades, foi feita uma Matriz de Priorização na qual cada um dos tópicos acima foi avaliado separadamente, levando em consideração sua importância e possibilidade de execução. O objetivo dessa dinâmica foi definir, a partir dos critérios estabelecidos e das opiniões de cada membro do grupo, qual seria a melhor questão de pesquisa a ser abordada daqui em diante. Concluída a Matriz, a alternativa que se destacou como melhor possibilidade de atuação foi a que se refere à Automatização de processos. 
 </p>
 
-*MATRIZ DE PRIORIZAÇÃO*
+**MATRIZ DE PRIORIZAÇÃO**
+
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Home/image_1.png)
 
 <p align=”justify”> &emsp;&emsp;A escolha desta questão de pesquisa, além dos critérios citados, também é a que melhor atende ao cenário atual de isolamento social, pois possibilita que o projeto seja desenvolvido de forma remota sem grandes impedimentos, além de abranger grande parte da problemática entregue pelo desafio. Caso a comunicação com a Neoenergia se torne dificultosa, a realização de pesquisas pode ser tocada de forma independente, enquanto testes que demandam dados da empresa podem ser realizados através da simulação dos mesmos.
 </p>
