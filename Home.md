@@ -23,8 +23,6 @@
 <p align=”justify”> &emsp;&emsp;Caso fique comprovada a irregularidade, apenas com a disposição de todos estes recursos (documentos) é que a Companhia Elétrica pode, juridicamente, cobrar o valor de recuperação do consumidor. O cálculo desse valor é feito através da média dos últimos 12 meses de consumo daquela UC, sendo enviado diretamente para o titular como fatura. 
 </p>
 
-**JORNADA** 
-
 ![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Home/image_2.png)
 
 
