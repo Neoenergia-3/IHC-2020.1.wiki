@@ -23,6 +23,10 @@
 <p align=”justify”> &emsp;&emsp;Caso fique comprovada a irregularidade, apenas com a disposição de todos estes recursos (documentos) é que a Companhia Elétrica pode, juridicamente, cobrar o valor de recuperação do consumidor. O cálculo desse valor é feito através da média dos últimos 12 meses de consumo daquela UC, sendo enviado diretamente para o titular como fatura. 
 </p>
 
+**JORNADA** 
+
+![](https://github.com/Neoenergia-3/IHC-2020.1/blob/master/wiki/Home/image_2.png)
+
 
 <p align=”justify”> &emsp;&emsp;Neste processo, ilustrado pela figura acima, vários pontos críticos foram identificados: alguns TOI’s ficam com uma baixa legibilidade por serem preenchidos à mão; é comum que fotos não sejam adicionadas ao sistema ou, quando são, possuírem uma péssima qualidade; os medidores que precisam ser levado à perícia podem levar até 10 dias para chegar lá, além de ter um prazo de 20 à 30 dias do laboratório para a disponibilização do laudo final; apenas quando o laudo chega é que alguém, manualmente, vai no sistema checar se o que está escrito ali está de acordo com o relatado no TOI e as fotos daquele caso, o que às vezes faz com que se passem 40 dias para alguém perceber que a foto não está em boa qualidade ou o TOI não está legível; entre outros aspectos. 
 </p>
